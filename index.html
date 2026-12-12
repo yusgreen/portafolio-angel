@@ -125,6 +125,11 @@ dialog.lb img{width:100%;max-height:78vh;object-fit:contain;background:var(--sur
 .timeline li::before{content:"";position:absolute;left:-6px;top:.45rem;width:10px;height:10px;border-radius:50%;background:var(--accent)}
 .what{font-weight:600;font-size:.95rem;display:block}
 .where{color:var(--muted);font-size:.9rem}
+.mods{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem}
+.mods li{padding-left:.9rem;border-left:2px solid var(--line);font-size:.9rem;color:var(--muted);line-height:1.55}
+.mods strong{display:block;color:var(--fg);font-weight:600;font-size:.95rem;margin-bottom:.1rem}
+.mods-hl{margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+.mods-hl strong{color:var(--accent);font-weight:600}
 
 .contact{background:var(--surface);border:1px solid var(--line);border-radius:var(--rl);padding:2rem;display:grid;gap:2rem}
 @media(min-width:700px){.contact{grid-template-columns:1.3fr 1fr;align-items:center;padding:2.5rem}}
@@ -282,8 +287,15 @@ footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);background:var(--b
         <span class="when">Abr 2026 — presente</span>
         <h3>Desarrollador Full-Stack (prácticas)</h3>
         <span class="where">Nuevo Horizonte Mayorista · Lima, Perú</span>
-        <p>Desarrollo de módulos de un ERP junto a un equipo real, con Git, ramas y revisión de código.</p>
-        <!-- TODO: añade 2-3 logros concretos y verdaderos de tus prácticas (módulo, tecnología, resultado). -->
+        <p>ERP interno (Next.js, NestJS, Prisma y MySQL) con 3 roles: Gerente, Líder y Empleado. Implementé 8 módulos de punta a punta siguiendo los diseños en Figma y los requerimientos de jefatura, entregué los primeros MVPs y absorbí el rediseño posterior del equipo.</p>
+        <ul class="mods">
+          <li><strong>Asistencia</strong><span>Marcado con GPS e IP, tolerancias de tardanza y cierre automático de jornada · la asistencia dejó de llevarse en hojas de cálculo y las tardanzas pasaron a medirse.</span></li>
+          <li><strong>Solicitudes y aprobaciones</strong><span>Formulario por tipo con adjuntos y bandeja única del gerente · los permisos dejaron de pedirse por WhatsApp y cada decisión quedó con sustento y rastro.</span></li>
+          <li><strong>Dashboard de empleado</strong><span>Asistencia del día, tareas, ventas y solicitudes en una sola vista · cada trabajador se autogestiona y jefatura deja de responder consultas repetidas.</span></li>
+          <li><strong>Ventas, metas y control de ventas</strong><span>Registro idempotente, multi-moneda separada y pipeline Pendiente → En proceso → Pagado/Rechazada con aprobación del gerente · se eliminaron duplicados y el cálculo manual de comisiones.</span></li>
+          <li><strong>Cumpleaños</strong><span>Módulo diseñado por mí, sin Figma, sincronizado con Staff · mensajes programados que antes se olvidaban, con historial y agradecimientos.</span></li>
+        </ul>
+        <p class="mods-hl"><strong>Logro técnico:</strong> cadena justificación → aprobación → actualización automática de asistencia, integrando tres módulos desde el servidor.</p>
       </div>
       <div class="card reveal">
         <h3>Formación</h3>
