@@ -128,6 +128,11 @@ dialog.lb img{width:100%;max-height:78vh;object-fit:contain;background:var(--sur
 .mods{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.9rem}
 .mods li{padding-left:.9rem;border-left:2px solid var(--line);font-size:.9rem;color:var(--muted);line-height:1.55}
 .mods strong{display:block;color:var(--fg);font-weight:600;font-size:.95rem;margin-bottom:.1rem}
+.mods-debug{margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid var(--line)}
+.mods-debug h4{font:600 .72rem var(--mono);letter-spacing:.06em;color:var(--accent);margin:0 0 .5rem;text-transform:uppercase}
+.mods-debug ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--muted)}
+.mods-debug li{margin:.3rem 0}.mods-debug li::marker{color:var(--accent)}
+.mods-debug strong{color:var(--fg);font-weight:500}
 .mods-hl{margin:1.2rem 0 0;padding-top:1rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
 .mods-hl strong{color:var(--accent);font-weight:600}
 
@@ -295,6 +300,14 @@ footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);background:var(--b
           <li><strong>Ventas, metas y control de ventas</strong><span>Registro idempotente, multi-moneda separada y pipeline Pendiente → En proceso → Pagado/Rechazada con aprobación del gerente · se eliminaron duplicados y el cálculo manual de comisiones.</span></li>
           <li><strong>Cumpleaños</strong><span>Módulo diseñado por mí, sin Figma, sincronizado con Staff · mensajes programados que antes se olvidaban, con historial y agradecimientos.</span></li>
         </ul>
+        <div class="mods-debug">
+          <h4>Depuración y estabilidad</h4>
+          <ul>
+            <li><strong>Reintentos infinitos:</strong> la vista de asistencia se bloqueaba reintentando sin fin cuando el backend no respondía; ahora falla una vez y avisa.</li>
+            <li><strong>Totales de ventas:</strong> el resumen sumaba ventas pendientes y rechazadas; hoy solo cuenta lo efectivamente pagado.</li>
+            <li><strong>Duplicados y datos fantasma:</strong> ventas repetidas por reintentos del usuario, adjuntos duplicados en solicitudes y un campo de purga que nunca se registraba.</li>
+          </ul>
+        </div>
         <p class="mods-hl"><strong>Logro técnico:</strong> cadena justificación → aprobación → actualización automática de asistencia, integrando tres módulos desde el servidor.</p>
       </div>
       <div class="card reveal">
