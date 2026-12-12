@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Angel Pereda · Desarrollador Full-Stack</title>
+<meta name="description" content="Portafolio de Angel Pereda, desarrollador full-stack. Proyectos: NovaSalud (gestión farmacéutica), ML Platform y Mochi (generador de imágenes con IA). Disponible para prácticas y posiciones junior.">
+<meta name="author" content="Angel David Pereda Chavez">
+<link rel="canonical" href="https://angel-pereda.netlify.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e293b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%2310b981' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Angel Pereda · Desarrollador Full-Stack">
+<meta property="og:description" content="Desarrollador full-stack. Proyectos de gestión farmacéutica, plataforma de ML y generador de imágenes con IA.">
+<meta property="og:url" content="https://angel-pereda.netlify.app/">
+<meta property="og:locale" content="es_PE">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Angel David Pereda Chavez","jobTitle":"Desarrollador Full-Stack","url":"https://angel-pereda.netlify.app/","sameAs":["https://github.com/yusgreen","https://www.linkedin.com/in/angel-pereda-chavez-7a87253a6"],"email":"angel.peredachvz@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Lima","addressCountry":"PE"},"knowsAbout":["React","Node.js","TypeScript","Next.js","Prisma","Machine Learning"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+:root{--bg:#f8fafc;--bg-2:#fff;--surface:#fff;--surface-2:#f1f5f9;--line:#e2e8f0;--fg:#1e293b;--muted:#566377;--accent:#047857;--accent-2:#065f46;--glow:rgba(4,120,87,.1);--on-accent:#fff;--mono:"JetBrains Mono",ui-monospace,Menlo,monospace;--sans:"Inter",system-ui,sans-serif;--r:12px;--rl:16px}
+:root[data-theme="dark"]{--bg:#0f172a;--bg-2:#131d33;--surface:#1e293b;--surface-2:#334155;--line:#334155;--fg:#f1f5f9;--muted:#a6b3c6;--accent:#34d399;--accent-2:#6ee7b7;--glow:rgba(52,211,153,.12);--on-accent:#052e22}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f172a;--bg-2:#131d33;--surface:#1e293b;--surface-2:#334155;--line:#334155;--fg:#f1f5f9;--muted:#a6b3c6;--accent:#34d399;--accent-2:#6ee7b7;--glow:rgba(52,211,153,.12);--on-accent:#052e22}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:6rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.5rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);background:color-mix(in srgb,var(--bg) 88%,transparent);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0)}
+.nav-inner{max-width:1120px;margin:0 auto;padding:.8rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+.brand{font:700 1.05rem var(--mono);display:flex;align-items:center;gap:.5rem}
+.brand::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.nav-links{display:flex;gap:1.4rem;font-size:.9rem;color:var(--muted)}
+.nav-links a:hover{color:var(--fg)}
+@media(max-width:640px){.nav-links{order:3;width:100%;overflow-x:auto;gap:1.2rem;padding-bottom:.2rem;scrollbar-width:none}.nav-links a{white-space:nowrap;flex-shrink:0}}
+.toggle{background:var(--surface);border:1px solid var(--line);color:var(--fg);padding:.45rem .75rem;border-radius:8px;cursor:pointer;font-size:.9rem;line-height:1}
+.toggle:hover{border-color:var(--accent)}
+.i-moon{display:none}
+:root[data-theme="dark"] .i-sun{display:none}:root[data-theme="dark"] .i-moon{display:inline}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .i-sun{display:none}:root:not([data-theme="light"]) .i-moon{display:inline}}
+
+.hero{padding:5rem 0 4rem;min-height:80vh;display:flex;align-items:center}
+.hero-grid{display:grid;gap:3rem;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.2fr .8fr;gap:4rem}}
+.hero-meta{font:500 .85rem var(--mono);color:var(--accent);display:flex;align-items:center;gap:.6rem;margin-bottom:1.5rem}
+.hero-meta::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.5;transform:scale(.85)}}
+h1{font-weight:700;font-size:clamp(2.3rem,6vw,3.8rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 1.5rem;color:var(--fg)}
+.lead{font-size:1.1rem;color:var(--muted);max-width:46ch;margin:0 0 2rem;line-height:1.7}
+.facts{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 2rem;padding:0;list-style:none}
+.facts li{font:500 .82rem var(--mono);padding:.4rem .8rem;border:1px solid var(--line);border-radius:6px;color:var(--muted);background:var(--surface)}
+.facts strong{color:var(--fg)}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.4rem;border-radius:8px;font-weight:500;font-size:.95rem;border:1px solid var(--line);background:var(--surface);color:var(--fg);transition:border-color .2s,transform .2s}
+.btn:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.btn.primary{background:var(--accent);color:var(--on-accent);border-color:var(--accent);font-weight:600}
+.btn.primary:hover{background:var(--accent-2);border-color:var(--accent-2);color:var(--on-accent)}
+.btn.ghost{background:transparent;border-color:transparent;color:var(--muted)}
+
+.avatar-wrap{display:flex;justify-content:center}
+.avatar{width:260px;height:320px;border-radius:var(--rl);background:linear-gradient(135deg,var(--surface-2),var(--surface));border:1px solid var(--line);position:relative;overflow:hidden;display:grid;place-items:center}
+.avatar img{width:100%;height:100%;object-fit:cover;object-position:top;position:absolute;inset:0;z-index:1}
+.avatar .initials{font:700 5rem var(--mono);color:var(--accent);letter-spacing:-.05em}
+
+section{padding:5rem 0;border-top:1px solid var(--line);background:var(--bg-2)}
+section:nth-of-type(even){background:var(--bg)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:2.5rem;flex-wrap:wrap}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;margin:0;letter-spacing:-.01em}
+.tag{font:500 .75rem var(--mono);color:var(--muted);padding:.35rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+
+.projects-grid{display:grid;gap:1.75rem}
+@media(min-width:800px){.projects-grid{grid-template-columns:1fr 1fr}.projects-grid>:last-child{grid-column:1/-1}}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:var(--rl);padding:1.75rem;display:flex;flex-direction:column;gap:1.1rem;transition:border-color .25s}
+.proj:hover{border-color:var(--accent)}
+.proj h3{font-size:1.35rem;margin:0}
+.meta{font:500 .78rem var(--mono);color:var(--muted);margin:.2rem 0 0}
+.stack{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.stack li{font:500 .75rem var(--mono);padding:.25rem .6rem;border-radius:5px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
+.cols{display:grid;gap:1.25rem}
+@media(min-width:560px){.cols{grid-template-columns:1fr 1fr}}
+.proj h4{font:600 .8rem var(--mono);letter-spacing:.06em;color:var(--accent);margin:0 0 .4rem}
+.proj ul.pts{margin:0;padding-left:1.1rem;color:var(--muted);font-size:.92rem}
+.pts li{margin:.25rem 0}.pts li::marker{color:var(--accent)}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.chips li{font-size:.78rem;padding:.25rem .6rem;border-radius:5px;background:var(--glow);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);font-weight:500}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-top:auto;padding-top:1rem;border-top:1px solid var(--line)}
+.note{font:500 .78rem var(--mono);color:var(--muted);padding:.3rem .7rem;border:1px dashed var(--line);border-radius:5px}
+
+.skills-grid{display:grid;gap:1.25rem}
+@media(min-width:700px){.skills-grid{grid-template-columns:repeat(3,1fr)}}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem}
+.skill h3{font:600 .85rem var(--mono);color:var(--accent);margin:0 0 .8rem}
+.skill p{margin:0;color:var(--muted);font-size:.93rem}
+.skill strong{color:var(--fg);font-weight:500}
+
+.exp-grid{display:grid;gap:1.5rem}
+@media(min-width:800px){.exp-grid{grid-template-columns:1.2fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--rl);padding:1.75rem}
+.card h3{font-size:1.15rem;margin:0 0 .25rem}
+.card p{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.when{font:500 .78rem var(--mono);color:var(--accent);display:block}
+.timeline{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:1.1rem}
+.timeline li{padding-left:1.25rem;position:relative;border-left:2px solid var(--line)}
+.timeline li::before{content:"";position:absolute;left:-6px;top:.45rem;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.what{font-weight:600;font-size:.95rem;display:block}
+.where{color:var(--muted);font-size:.9rem}
+
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:var(--rl);padding:2rem;display:grid;gap:2rem}
+@media(min-width:700px){.contact{grid-template-columns:1.3fr 1fr;align-items:center;padding:2.5rem}}
+.contact h3{font-size:1.7rem;margin:0 0 .5rem}
+.contact p{color:var(--muted);margin:0 0 1.5rem;max-width:42ch}
+.links{display:flex;flex-direction:column;gap:.7rem}
+.links a{display:flex;align-items:center;gap:.8rem;padding:.9rem 1.1rem;border:1px solid var(--line);border-radius:8px;font:400 .9rem var(--mono);background:var(--bg);overflow-wrap:anywhere}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+.ic{width:18px;text-align:center;color:var(--muted);flex:none}
+
+footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);background:var(--bg);color:var(--muted);font-size:.9rem}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="brand">angel.pereda</div>
+    <div class="nav-links">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <button class="toggle" id="themeToggle" aria-label="Cambiar tema"><span class="i-sun">☀</span><span class="i-moon">☾</span></button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="hero-meta">Disponible para prácticas y posiciones junior · Lima, Perú</div>
+      <h1>Convierto procesos manuales en sistemas digitales.</h1>
+      <p class="lead">Soy Angel Pereda, estudiante de Ingeniería de Software con IA en SENATI. Hago prácticas desarrollando módulos de un ERP en Nuevo Horizonte Mayorista y construyo proyectos propios de gestión y machine learning.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#proyectos">Ver proyectos</a>
+        <!-- TODO: sube tu CV como cv-angel-pereda.pdf junto a este archivo -->
+        <a class="btn" href="cv-angel-pereda.pdf" target="_blank" rel="noopener">Descargar CV</a>
+        <a class="btn ghost" href="https://github.com/yusgreen" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/angel-pereda-chavez-7a87253a6" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="avatar-wrap">
+      <div class="avatar">
+        <img src="foto.jpg" alt="Foto de Angel Pereda" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="initials" aria-hidden="true" style="display:none">AP</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="proyectos">
+  <div class="wrap">
+    <div class="section-head"><h2>Proyectos</h2><span class="tag">3 proyectos personales</span></div>
+    <div class="projects-grid">
+
+      <article class="proj reveal">
+        <div><h3>NovaSalud</h3><p class="meta">Gestión farmacéutica · Proyecto personal · 2026</p></div>
+        <ul class="stack"><li>React</li><li>Vite</li><li>Node.js</li><li>Express</li><li>Prisma</li><li>SQLite</li></ul>
+        <div class="cols">
+          <div><h4>Problema</h4><ul class="pts">
+            <li>Saber cuánto stock hay sin contar a mano.</li>
+            <li>No perder productos por vencimiento.</li>
+            <li>Evitar totales mal calculados o acciones sin permiso.</li></ul></div>
+          <div><h4>Solución</h4><ul class="pts">
+            <li>Control de stock automático en cada venta.</li>
+            <li>Seguimiento de caducidades, proveedores y reportes.</li>
+            <li>El backend valida permisos y recalcula totales.</li></ul></div>
+        </div>
+        <ul class="chips"><li>Diseño de base de datos</li><li>API REST con Express</li><li>Reglas de negocio en el servidor</li><li>Permisos por rol</li><li>React con componentes reutilizables</li><li>Interfaz responsive</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://github.com/yusgreen/nova-salud" target="_blank" rel="noopener">Ver código</a>
+          <a class="btn primary" href="https://nova-salud-1.onrender.com" target="_blank" rel="noopener">Demo en vivo</a>
+          <span class="note">La primera carga puede tardar ~30 s</span>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div><h3>ML Platform</h3><p class="meta">Machine learning · Proyecto personal · 2026</p></div>
+        <ul class="stack"><li>Next.js</li><li>TypeScript</li><li>FastAPI</li><li>scikit-learn</li><li>pandas</li><li>matplotlib</li><li>Groq API</li><li>Ollama</li><li>SQLite</li></ul>
+        <div class="cols">
+          <div><h4>Problema</h4><ul class="pts">
+            <li>Datasets, entrenamientos y experimentos dispersos en archivos.</li>
+            <li>Comparar resultados de distintos modelos.</li>
+            <li>Seguir funcionando si el servicio de IA externo falla.</li></ul></div>
+          <div><h4>Solución</h4><ul class="pts">
+            <li>Interfaz para subir CSV, configurar entrenamientos y ver métricas.</li>
+            <li>Descarga de modelos con versionado automático.</li>
+            <li>Texto generado con Groq y respaldo local con Ollama.</li></ul></div>
+        </div>
+        <ul class="chips"><li>Next.js con FastAPI</li><li>scikit-learn y pandas</li><li>Seguimiento de experimentos</li><li>Versionado de modelos</li><li>Integración de LLM</li><li>Diseño con respaldo ante fallos</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://github.com/yusgreen/ml-platform" target="_blank" rel="noopener">Ver código</a>
+          <span class="note">Demo en vivo: próximamente</span>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div><h3>Mochi · Generador de imágenes con IA</h3><p class="meta">Full-stack · Proyecto personal · 2026</p></div>
+        <ul class="stack"><li>Node.js</li><li>Express</li><li>TypeScript</li><li>Vanilla JS</li><li>Agnes AI</li></ul>
+        <div class="cols">
+          <div><h4>Problema</h4><ul class="pts">
+            <li>Generar imágenes con IA a partir de texto.</li>
+            <li>Organizar la galería de imágenes generadas.</li>
+            <li>Convertir ideas en prompts con un asistente conversacional.</li></ul></div>
+          <div><h4>Solución</h4><ul class="pts">
+            <li>Proxy seguro entre el navegador y la API de Agnes: las claves nunca llegan al cliente.</li>
+            <li>Galería local con selección múltiple, lightbox y descarga PNG/JPG/WebP.</li>
+            <li>Asistente Mochi que transforma ideas en prompts listos para usar.</li></ul></div>
+        </div>
+        <ul class="chips"><li>Arquitectura full-stack segura</li><li>Proxy API y validación de claves</li><li>Escrituras atómicas de archivos</li><li>SPA con Vanilla JS</li><li>Autenticación, CORS y anti-inyección de prompts</li><li>Diseño responsive y accesible</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://github.com/yusgreen/GeneradordeimagenesMochi" target="_blank" rel="noopener">Ver código</a>
+          <a class="btn primary" href="https://generadordeimagenesmochi.onrender.com" target="_blank" rel="noopener">Demo en vivo</a>
+          <span class="note">Demo abierta · límite diario de uso · puede tardar ~30 s en despertar</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experiencia">
+  <div class="wrap">
+    <div class="section-head"><h2>Experiencia y formación</h2><span class="tag">trayectoria</span></div>
+    <div class="exp-grid">
+      <div class="card reveal">
+        <span class="when">Abr 2026 — presente</span>
+        <h3>Desarrollador Full-Stack (prácticas)</h3>
+        <span class="where">Nuevo Horizonte Mayorista · Lima, Perú</span>
+        <p>Desarrollo de módulos de un ERP junto a un equipo real, con Git, ramas y revisión de código.</p>
+        <!-- TODO: añade 2-3 logros concretos y verdaderos de tus prácticas (módulo, tecnología, resultado). -->
+      </div>
+      <div class="card reveal">
+        <h3>Formación</h3>
+        <ul class="timeline">
+          <li><span class="when">2024 — presente</span><span class="what">Técnico en Ingeniería de Software con IA</span><span class="where">SENATI · 5.º semestre</span></li>
+          <li><span class="when">2025</span><span class="what">TOEFL ITP Nivel 2 · 463/500</span><span class="where">ICPNA · Inglés Intermedio 12</span></li>
+        </ul>
+        <p>Siguiente paso: ruta a bachiller, en SENATI o en una universidad, para titularme como ingeniero de software.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="habilidades">
+  <div class="wrap">
+    <div class="section-head"><h2>Habilidades</h2><span class="tag">stack técnico</span></div>
+    <div class="skills-grid">
+      <div class="skill reveal"><h3>Frontend</h3><p><strong>React, Next.js (App Router), TypeScript, Tailwind CSS, Vite.</strong> Componentes reutilizables e interfaces responsive.</p></div>
+      <div class="skill reveal"><h3>Backend</h3><p><strong>Node.js, Express, NestJS, FastAPI, APIs REST.</strong> Arquitectura modular, validaciones financieras, autenticación 2FA.</p></div>
+      <div class="skill reveal"><h3>Bases de datos</h3><p><strong>MySQL, PostgreSQL, SQLite, Prisma ORM.</strong> Diseño de esquemas, migraciones, reglas de negocio en el servidor.</p></div>
+      <div class="skill reveal"><h3>Machine learning</h3><p><strong>scikit-learn, pandas, matplotlib, seaborn.</strong> Entrenamiento de modelos, métricas, seguimiento de experimentos.</p></div>
+      <div class="skill reveal"><h3>IA y LLM</h3><p><strong>Groq API, Ollama.</strong> Integración de LLM con respaldo local ante fallos.</p></div>
+      <div class="skill reveal"><h3>Equipo</h3><p><strong>Git (ramas, PRs, code review), Agile/Scrum.</strong> Trabajo con equipo real en prácticas profesionales.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <div class="section-head"><h2>Contacto</h2><span class="tag">hablemos</span></div>
+    <div class="contact reveal">
+      <div>
+        <h3>¿Tienes un proyecto o una oportunidad?</h3>
+        <p>Me interesa aplicar lo que sé en la digitalización de procesos operativos: control de inventarios, seguimiento de mantenimiento y dashboards de producción. A futuro, machine learning en datos industriales (mantenimiento predictivo).</p>
+        <a class="btn primary" href="mailto:angel.peredachvz@gmail.com">Escríbeme</a>
+      </div>
+      <div class="links">
+        <a href="mailto:angel.peredachvz@gmail.com"><span class="ic">@</span>angel.peredachvz@gmail.com</a>
+        <a href="https://github.com/yusgreen" target="_blank" rel="noopener"><span class="ic">&lt;/&gt;</span>GitHub · yusgreen</a>
+        <a href="https://www.linkedin.com/in/angel-pereda-chavez-7a87253a6" target="_blank" rel="noopener"><span class="ic">in</span>LinkedIn · angel-pereda-chavez</a>
+        <a href="cv-angel-pereda.pdf" target="_blank" rel="noopener"><span class="ic">↓</span>Descargar CV (PDF)</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Angel David Pereda Chávez · Lima, Perú</div></footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
+  document.getElementById('themeToggle').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    var next=cur==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next)}catch(e){}
+  });
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  }else{els.forEach(function(e){e.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
