@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Angel Pereda · Desarrollador Full-Stack</title>
-<meta name="description" content="Portafolio de Angel Pereda, desarrollador full-stack. Proyectos: NovaSalud (gestión farmacéutica), ML Platform y Mochi (generador de imágenes con IA). Disponible para prácticas y posiciones junior.">
+<meta name="description" content="Portafolio de Angel Pereda, desarrollador full-stack. Proyectos: Mochi Voice Assistant (asistente de escritorio con voz e IA), NovaSalud (gestión farmacéutica), ML Platform y Mochi (generador de imágenes con IA). Disponible para prácticas y posiciones junior.">
 <meta name="author" content="Angel David Pereda Chavez">
 <link rel="canonical" href="https://angel-pereda.netlify.app/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231e293b'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%2310b981' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Angel Pereda · Desarrollador Full-Stack">
-<meta property="og:description" content="Desarrollador full-stack. Proyectos de gestión farmacéutica, plataforma de ML y generador de imágenes con IA.">
+<meta property="og:description" content="Asistente de escritorio con voz e IA, gestión farmacéutica, plataforma de ML y generador de imágenes con IA.">
 <meta property="og:url" content="https://angel-pereda.netlify.app/">
 <meta property="og:locale" content="es_PE">
 <meta name="twitter:card" content="summary">
@@ -80,6 +80,7 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:700;margin:0;letter-spacing:-.
 @media(min-width:800px){.projects-grid{grid-template-columns:1fr 1fr}.projects-grid>:last-child{grid-column:1/-1}}
 .proj{background:var(--surface);border:1px solid var(--line);border-radius:var(--rl);padding:1.75rem;display:flex;flex-direction:column;gap:1.1rem;transition:border-color .25s}
 .proj:hover{border-color:var(--accent)}
+.proj.featured{grid-column:1/-1;background:linear-gradient(180deg,var(--surface),color-mix(in srgb,var(--glow) 45%,var(--surface)))}
 .proj h3{font-size:1.35rem;margin:0}
 .meta{font:500 .78rem var(--mono);color:var(--muted);margin:.2rem 0 0}
 .stack{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
@@ -194,8 +195,28 @@ footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);background:var(--b
 <main>
 <section id="proyectos">
   <div class="wrap">
-    <div class="section-head"><h2>Proyectos</h2><span class="tag">3 proyectos personales</span></div>
+    <div class="section-head"><h2>Proyectos</h2><span class="tag">4 proyectos personales</span></div>
     <div class="projects-grid">
+
+      <article class="proj featured reveal">
+        <div><h3>Mochi Voice Assistant · Asistente de escritorio con IA</h3><p class="meta">Asistente personal · Proyecto personal · 2026 · en desarrollo activo</p></div>
+        <ul class="stack"><li>Python</li><li>API compatible OpenAI</li><li>Ollama</li><li>Groq Whisper</li><li>edge-tts</li><li>Playwright / CDP</li><li>SQLite</li></ul>
+        <div class="cols">
+          <div><h4>Problema</h4><ul class="pts">
+            <li>Asistentes que solo responden texto y no ejecutan nada real en el escritorio.</li>
+            <li>Depender de la nube incluso para tareas simples: si se cae la conexión, todo deja de funcionar.</li>
+            <li>Dar acceso a archivos, apps y navegador sin un modelo claro de permisos y confirmaciones.</li></ul></div>
+          <div><h4>Solución</h4><ul class="pts">
+            <li>Orquestador con function calling (máximo 5 iteraciones y 20 turnos de historial) para abrir apps, crear y leer archivos, tomar notas y controlar música.</li>
+            <li>Voz bidireccional: STT con Groq Whisper y respaldo local con faster-whisper, TTS con edge-tts, VAD, filtro anti-eco, wake word y modo continuo.</li>
+            <li>Sandbox de archivos con validación de path traversal, whitelist de apps, confirmación para acciones destructivas y automatización del navegador vía CDP.</li></ul></div>
+        </div>
+        <ul class="chips"><li>Function calling</li><li>Voz continua (STT/TTS)</li><li>Fallback local con Ollama</li><li>Sandbox y whitelist</li><li>Automatización de navegador</li><li>SQLite en modo WAL</li><li>131 pruebas automatizadas</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://github.com/yusgreen/mochi-voice-assistant" target="_blank" rel="noopener">Ver código</a>
+          <span class="note">En desarrollo activo · sin demo pública</span>
+        </div>
+      </article>
 
       <article class="proj reveal">
         <div><h3>NovaSalud</h3><p class="meta">Gestión farmacéutica · Proyecto personal · 2026</p></div>
