@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Angel David Pereda Chavez · CV</title>
+<style>
+  @page { size: A4; margin: 11mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto;
+    max-width: 190mm;
+    font: 9.3pt/1.29 "Segoe UI", Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+    background: #fff;
+  }
+  h1 { font-size: 18pt; margin: 0 0 .6mm; letter-spacing: -.01em; }
+  .role { font-size: 10pt; font-weight: 600; color: #0b5c46; margin: 0 0 1.6mm; }
+  .contact { font-size: 8.5pt; color: #333; margin: 0 0 3.5mm; line-height: 1.42; }
+  .contact a { color: #333; text-decoration: none; }
+  h2 {
+    font-size: 8.8pt; text-transform: uppercase; letter-spacing: .09em;
+    margin: 3.4mm 0 1.4mm; padding-bottom: .6mm;
+    border-bottom: 1px solid #b9b9b9;
+  }
+  p { margin: 0 0 1.6mm; }
+  ul { margin: 0 0 .8mm; padding-left: 4.5mm; }
+  li { margin: 0 0 .75mm; }
+  .job { display: flex; justify-content: space-between; gap: 4mm; align-items: baseline; }
+  .job strong { font-size: 10pt; }
+  .job span { font-size: 8.6pt; color: #444; white-space: nowrap; }
+  .org { font-size: 9pt; color: #444; margin: 0 0 1.2mm; }
+  .proj { margin: 0 0 1.9mm; }
+  .proj strong { font-size: 9.8pt; }
+  .proj .tech { font-size: 8.6pt; color: #444; }
+  .proj a { color: #0b5c46; text-decoration: none; }
+  .skills { margin: 0; padding: 0; list-style: none; }
+  .skills li { margin: 0 0 1mm; }
+  .skills b { color: #111; }
+  .two { display: flex; justify-content: space-between; gap: 6mm; }
+  .two > div { flex: 1; }
+  @media print { a { color: #1a1a1a; } }
+</style>
+</head>
+<body>
+
+<h1>Angel David Pereda Chavez</h1>
+<p class="role">Desarrollador Full-Stack Junior</p>
+<p class="contact">
+  Lima, Perú · <a href="mailto:musicaycodigo@gmail.com">musicaycodigo@gmail.com</a><br>
+  <a href="https://github.com/yusgreen">github.com/yusgreen</a> ·
+  <a href="https://www.linkedin.com/in/angel-pereda-chavez-7a87253a6">linkedin.com/in/angel-pereda-chavez-7a87253a6</a> ·
+  <a href="https://angel-pereda.onrender.com/">angel-pereda.onrender.com</a>
+</p>
+
+<h2>Perfil</h2>
+<p>
+  Estudiante de 5.º semestre de Ingeniería de Software con IA en SENATI, con prácticas en el ERP interno de
+  Nuevo Horizonte Mayorista (Next.js, NestJS, Prisma y MySQL). Desarrollé módulos de asistencia, solicitudes,
+  ventas y dashboards usando IA como asistente de programación, con verificación, pruebas y depuración propias.
+  Busco mi primera posición junior para mantener y mejorar sistemas en producción.
+</p>
+
+<h2>Experiencia</h2>
+<div class="job">
+  <strong>Desarrollador Full-Stack (prácticas profesionales)</strong>
+  <span>Abr 2026 — presente</span>
+</div>
+<p class="org">Nuevo Horizonte Mayorista · Lima, Perú · ERP interno multirol (Gerente, Líder, Empleado)</p>
+<ul>
+  <li>Me incorporé sin base consolidada y en la primera semana ya trabajaba con el flujo del equipo: ramas, pull requests y revisión de código.</li>
+  <li><b>Asistencia:</b> marcado con GPS e IP, tolerancias de tardanza, cierre automático de jornada e historial con exportación.</li>
+  <li><b>Solicitudes y aprobaciones:</b> formularios por tipo con adjuntos, bandeja única de gerencia y aprobación o rechazo con trazabilidad.</li>
+  <li><b>Dashboard de empleado:</b> asistencia del día, tareas, ventas y solicitudes en una sola vista de autoservicio.</li>
+  <li><b>Ventas, metas y control:</b> multimoneda USD/PEN, idempotencia para evitar duplicados y pipeline con aprobación de gerencia; solo lo pagado cuenta para comisiones.</li>
+  <li><b>Cumpleaños:</b> módulo diseñado sin referencia de Figma, sincronizado con Staff, con envío programado e historial.</li>
+  <li><b>Calidad:</b> corregí reintentos infinitos, totales que sumaban ventas no pagadas, límites de monto por moneda y adjuntos duplicados.</li>
+  <li><b>Integración:</b> cadena justificación de tardanza → aprobación → actualización automática de asistencia entre tres módulos.</li>
+</ul>
+
+<h2>Proyectos personales</h2>
+<div class="proj">
+  <strong>Mochi · Estudio de imágenes con IA</strong> <span class="tech">— Node.js, Express, TypeScript, JavaScript vanilla, Render</span><br>
+  SPA con proxy en servidor hacia una API compatible con OpenAI: la clave nunca llega al navegador. Galería en disco con lightbox y descarga PNG/JPG/WebP, cupos diarios por IP y protección anti prompt-injection. <a href="https://github.com/yusgreen/GeneradordeimagenesMochi">Repositorio</a>
+</div>
+<div class="proj">
+  <strong>NovaSalud · Gestión farmacéutica</strong> <span class="tech">— React, Vite, Node.js, Express, Prisma, SQLite</span><br>
+  Control de stock automático en cada venta, seguimiento de caducidades, proveedores y reportes. El backend valida permisos y recalcula totales antes de guardar. <a href="https://github.com/yusgreen/nova-salud">Repositorio</a>
+</div>
+<div class="proj">
+  <strong>ML Platform · Machine learning</strong> <span class="tech">— Next.js, TypeScript, FastAPI, scikit-learn, pandas, Groq API, Ollama</span><br>
+  Carga de datasets CSV, configuración de entrenamientos, métricas y versionado de modelos, con LLM mediante Groq y respaldo local con Ollama. <a href="https://github.com/yusgreen/ml-platform">Repositorio</a>
+</div>
+
+<h2>Habilidades técnicas</h2>
+<ul class="skills">
+  <li><b>Frontend:</b> React, Next.js (App Router), TypeScript, Tailwind CSS, Vite.</li>
+  <li><b>Backend:</b> Node.js, Express, NestJS, FastAPI, APIs REST, validación y reglas de negocio en servidor.</li>
+  <li><b>Bases de datos:</b> MySQL, PostgreSQL, SQLite, Prisma ORM.</li>
+  <li><b>Datos e IA:</b> scikit-learn, pandas, matplotlib, Groq API, Ollama.</li>
+  <li><b>Herramientas:</b> Git (ramas, pull requests, code review), Agile/Scrum, documentación técnica.</li>
+</ul>
+
+<h2>Educación e idiomas</h2>
+<div class="two">
+  <div>
+    <b>Técnico en Ingeniería de Software con Inteligencia Artificial</b><br>
+    <span class="tech">SENATI · 2024 — presente · 5.º semestre</span>
+  </div>
+  <div>
+    <b>Idiomas</b><br>
+    <span class="tech">Español nativo · Inglés ICPNA Intermedio 12 (en curso) · TOEFL ITP Nivel 2: 463/500 (2025)</span>
+  </div>
+</div>
+
+</body>
+</html>
