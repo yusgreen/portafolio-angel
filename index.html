@@ -238,23 +238,35 @@ footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);background:var(--b
       </article>
 
       <article class="proj reveal">
-        <div><h3>Mochi · Generador de imágenes con IA</h3><p class="meta">Full-stack · Proyecto personal · 2026</p></div>
-        <ul class="stack"><li>Node.js</li><li>Express</li><li>TypeScript</li><li>Vanilla JS</li><li>Agnes AI</li></ul>
+        <div><h3>Mochi · Estudio de imágenes con IA</h3><p class="meta">Full-stack · Proyecto personal · 2026</p></div>
+        <ul class="stack"><li>Node.js</li><li>Express</li><li>TypeScript</li><li>Vanilla JS</li><li>API compatible OpenAI</li><li>Render</li></ul>
         <div class="cols">
           <div><h4>Problema</h4><ul class="pts">
-            <li>Generar imágenes con IA a partir de texto.</li>
-            <li>Organizar la galería de imágenes generadas.</li>
-            <li>Convertir ideas en prompts con un asistente conversacional.</li></ul></div>
+            <li>Generar imágenes con IA sin exponer la clave de la API en el navegador.</li>
+            <li>Guardar y ordenar las imágenes generadas sin depender de un servicio externo de almacenamiento.</li>
+            <li>Publicar una demo abierta sin que cualquiera consuma los créditos de la API.</li></ul></div>
           <div><h4>Solución</h4><ul class="pts">
-            <li>Proxy seguro entre el navegador y la API de Agnes: las claves nunca llegan al cliente.</li>
-            <li>Galería local con selección múltiple, lightbox y descarga PNG/JPG/WebP.</li>
-            <li>Asistente Mochi que transforma ideas en prompts listos para usar.</li></ul></div>
+            <li>SPA en JavaScript vanilla + API en Express y TypeScript: tres formatos, hasta dos variantes por petición y galería en disco con lightbox y descarga PNG/JPG/WebP.</li>
+            <li>Proxy en el servidor: la clave nunca llega al cliente y la app valida origen, tamaño y formato de cada respuesta.</li>
+            <li>Cupos diarios globales y por IP (5 imágenes y 10 consultas para la demo) visibles en la interfaz.</li></ul></div>
         </div>
-        <ul class="chips"><li>Arquitectura full-stack segura</li><li>Proxy API y validación de claves</li><li>Escrituras atómicas de archivos</li><li>SPA con Vanilla JS</li><li>Autenticación, CORS y anti-inyección de prompts</li><li>Diseño responsive y accesible</li></ul>
+        <ul class="chips"><li>Proxy a API compatible OpenAI</li><li>Escrituras atómicas en JSON y PNG</li><li>Cupos diarios por IP</li><li>Claves enmascaradas</li><li>Anti prompt-injection</li><li>Protección SSRF y path traversal</li><li>SPA sin frameworks</li></ul>
+        <div>
+          <h4>Capturas de la app</h4>
+          <ul class="shots">
+            <li><button type="button" data-caption="Crear · prompt, chips de estilo, formato y variantes"><img src="images/mochi-crear.jpg" alt="Vista Crear de Mochi con prompt y opciones de formato" loading="lazy" decoding="async" width="1800" height="882"></button></li>
+            <li><button type="button" data-caption="Galería · selección múltiple, lightbox y descarga"><img src="images/mochi-galeria.jpg" alt="Galería de imágenes generadas en Mochi" loading="lazy" decoding="async" width="1800" height="849"></button></li>
+            <li><button type="button" data-caption="Asistente Mochi · de la idea al prompt"><img src="images/mochi-asistente.jpg" alt="Asistente Mochi convirtiendo una idea en prompt" loading="lazy" decoding="async" width="367" height="782"></button></li>
+            <li><button type="button" data-caption="Configuración · claves enmascaradas y prueba de validez"><img src="images/mochi-configuracion.jpg" alt="Pantalla de configuración de claves de Mochi" loading="lazy" decoding="async" width="1800" height="863"></button></li>
+            <li><button type="button" data-caption="Prueba de fidelidad tipográfica · el modelo escribió «Mochi Studio» sin errores"><img src="images/mochi-cartel.jpg" alt="Cartel de madera generado con el texto Mochi Studio" loading="lazy" decoding="async" width="1024" height="1024"></button></li>
+            <li><button type="button" data-caption="Segunda variante del cartel generado con texto correcto"><img src="images/mochi-cartel-2.jpg" alt="Segunda variante del cartel Mochi Studio generado con IA" loading="lazy" decoding="async" width="1024" height="1024"></button></li>
+          </ul>
+          <p class="shots-note">Clic en una captura para ampliarla · capturas de la aplicación real</p>
+        </div>
         <div class="actions">
           <a class="btn" href="https://github.com/yusgreen/GeneradordeimagenesMochi" target="_blank" rel="noopener">Ver código</a>
           <a class="btn primary" href="https://generadordeimagenesmochi.onrender.com" target="_blank" rel="noopener">Demo en vivo</a>
-          <span class="note">Demo abierta · límite diario de uso · puede tardar ~30 s en despertar</span>
+          <span class="note">Demo abierta · 5 imágenes y 10 consultas al día · ~30 s en despertar</span>
         </div>
       </article>
 
