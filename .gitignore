@@ -11,6 +11,7 @@ desktop.ini
 *.pptx
 *.xlsx
 *.pdf
+!cv-angel-pereda.pdf
 archivosaconvertir/
 
 # Análisis (opcional, descomenta si no quieres subirlos)
