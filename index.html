@@ -200,18 +200,18 @@ footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);background:var(--b
 
       <article class="proj featured reveal">
         <div><h3>Mochi Voice Assistant · Asistente de escritorio con IA</h3><p class="meta">Asistente personal · Proyecto personal · 2026 · en desarrollo activo (sin interfaz gráfica aún)</p></div>
-        <ul class="stack"><li>Python</li><li>API compatible OpenAI</li><li>Ollama</li><li>Groq Whisper</li><li>edge-tts</li><li>Playwright / CDP</li><li>SQLite</li></ul>
+        <ul class="stack"><li>Python</li><li>NVIDIA NIM (OpenAI-compatible)</li><li>Ollama</li><li>Groq Whisper</li><li>Gemini Live</li><li>edge-tts</li><li>Playwright / CDP</li><li>SQLite</li></ul>
         <div class="cols">
           <div><h4>Problema</h4><ul class="pts">
             <li>Asistentes que solo responden texto y no ejecutan nada real en el escritorio.</li>
             <li>Depender de la nube incluso para tareas simples: si se cae la conexión, todo deja de funcionar.</li>
             <li>Dar acceso a archivos, apps y navegador sin un modelo claro de permisos y confirmaciones.</li></ul></div>
           <div><h4>Solución</h4><ul class="pts">
-            <li>Orquestador con function calling (máximo 5 iteraciones y 20 turnos de historial) para abrir apps, crear y leer archivos, tomar notas y controlar música.</li>
-            <li>Voz bidireccional: STT con Groq Whisper y respaldo local con faster-whisper, TTS con edge-tts, VAD, filtro anti-eco, wake word y modo continuo.</li>
+            <li>Orquestador con function calling (máximo 5 iteraciones y 20 turnos de historial) para abrir apps, gestionar archivos y documentos, tomar notas y reproducir música local.</li>
+            <li>Voz bidireccional: STT con Groq Whisper y respaldo local con faster-whisper, TTS con edge-tts, VAD, filtro anti-eco y wake word. Modo continuo con Gemini Live (audio a audio) y caída automática a la cascada STT → LLM → TTS.</li>
             <li>Sandbox de archivos con validación de path traversal, whitelist de apps, confirmación para acciones destructivas y automatización del navegador vía CDP.</li></ul></div>
         </div>
-        <ul class="chips"><li>Function calling</li><li>Voz continua (STT/TTS)</li><li>Fallback local con Ollama</li><li>Sandbox y whitelist</li><li>Automatización de navegador</li><li>SQLite en modo WAL</li><li>131 pruebas automatizadas</li><li>CLI · interfaz gráfica en hoja de ruta</li></ul>
+        <ul class="chips"><li>Function calling</li><li>Voz continua (STT/TTS)</li><li>Gemini Live (audio a audio)</li><li>Fallback local con Ollama</li><li>Sandbox y whitelist</li><li>Automatización de navegador</li><li>SQLite en modo WAL</li><li>400+ pruebas automatizadas</li><li>CLI · GUI en hoja de ruta</li></ul>
         <div class="actions">
           <a class="btn" href="https://github.com/yusgreen/mochi-voice-assistant" target="_blank" rel="noopener">Ver código</a>
           <span class="note">En desarrollo activo · hoy solo consola y voz · sin demo pública</span>
@@ -354,7 +354,7 @@ footer{padding:2.5rem 0 3rem;border-top:1px solid var(--line);background:var(--b
       <div class="skill reveal"><h3>Backend</h3><p><strong>Node.js, Express, NestJS, FastAPI, APIs REST.</strong> Arquitectura modular, validaciones financieras, autenticación 2FA.</p></div>
       <div class="skill reveal"><h3>Bases de datos</h3><p><strong>MySQL, PostgreSQL, SQLite, Prisma ORM.</strong> Diseño de esquemas, migraciones, reglas de negocio en el servidor.</p></div>
       <div class="skill reveal"><h3>Machine learning</h3><p><strong>scikit-learn, pandas, matplotlib, seaborn.</strong> Entrenamiento de modelos, métricas, seguimiento de experimentos.</p></div>
-      <div class="skill reveal"><h3>IA y LLM</h3><p><strong>Groq API, Ollama.</strong> Integración de LLM con respaldo local ante fallos.</p></div>
+      <div class="skill reveal"><h3>IA y LLM</h3><p><strong>Groq API, Gemini Live, Ollama.</strong> Integración de LLM con respaldo local ante fallos.</p></div>
       <div class="skill reveal"><h3>Equipo</h3><p><strong>Git (ramas, PRs, code review), Agile/Scrum.</strong> Trabajo con equipo real en prácticas profesionales.</p></div>
     </div>
   </div>
